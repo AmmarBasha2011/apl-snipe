@@ -1,0 +1,20 @@
+{
+  "name": "snipe",
+  "package": "snipelint",
+  "version": "1.0.0",
+  "title": "مكتبة snipe للغة APL",
+  "description": "مكتبة snipe للغة APL. كلمات عربية للغة APL تلف حزمة snipe.",
+  "entry": "snipe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snipelint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snipe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snipe"
+}
